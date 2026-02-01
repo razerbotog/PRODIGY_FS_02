@@ -1,3 +1,7 @@
+# PRODIGY_FS_02
+Prodify Internship Task 2
+Employee Management System: Develop a web application that allows administrators to perform CRUD (Create, Read, Update, Delete) operations on employee records. Ensure the system has proper validation and authentication mechanism to protect sensitive employee data
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
